@@ -11,6 +11,7 @@ const SWATCH: Record<ProgressState, string> = {
   "En cours": "bg-chart-3",
   "En attente de note": "bg-muted-foreground",
   "À surveiller": "bg-warn",
+  Rattrapage: "bg-bad",
 };
 
 // Crédits inscrits répartis par état, du plus sûr au moins sûr, avec le seuil ECE.
