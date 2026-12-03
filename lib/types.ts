@@ -157,7 +157,7 @@ export interface Stay {
   end: string;
 }
 
-export const PROGRESS_STATES = ["Validé", "En bonne voie", "En cours", "En attente de note", "À surveiller", "Rattrapage"] as const;
+export const PROGRESS_STATES = ["Validé", "En attente de note", "En bonne voie", "En cours", "À surveiller", "Rattrapage"] as const;
 export type ProgressState = (typeof PROGRESS_STATES)[number];
 
 // Section « Avancement des matières » de calendrier.md.
